@@ -1,13 +1,6 @@
 const router = require("express").Router();
 const playerModel = require("../../models/player/player");
 
-console.log("Profile routes file loaded");
-
-const {
-  saveConversation,
-  getConversation,
-} = require("../../controllers/conversations/conversations");
-
 const {
   createProfile,
   getProfile,
